@@ -6,9 +6,6 @@ npm-install -> npm start
 ## Essentials
 Project started with create-react-app https://github.com/facebook/create-react-app
 
-Used Libraries: 
+Notable Libraries: 
 - React-redux
 - Redux-loop
-- Moment.js
-- React-loader
-- 
